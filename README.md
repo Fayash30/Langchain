@@ -25,11 +25,16 @@ Exploring the core components of LangChain and learning how to interact with dif
 - OpenAI-compatible model interfaces
 - Experimenting with different chat models
 
+### Guardrails
+
+The Guardrails notebook covers PII detection, human approval for sensitive tool calls, custom input and output checks, and combining guardrails in a healthcare chatbot.
+
 ## 📂 Repository Structure
 
 ```text
 Langchain/
 ├── Langchain_updated/       # Chapter-wise implementations
+├── langchain_guardrails.ipynb # Guardrails with LangChain
 ├── src/
 │   └── langchain_learning/ # Python source code
 ├── requirements.txt
@@ -46,7 +51,7 @@ Build a strong practical foundation in:
 - LangChain ecosystem
 - Prompt engineering
 - Retrieval-Augmented Generation (RAG)
-- AI agents and tool calling
+- AI agents, tool calling, and guardrails
 - Agentic workflows
 - Production-oriented AI applications
 
